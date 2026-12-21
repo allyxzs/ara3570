@@ -1,0 +1,33 @@
+{
+ "n": 3570,
+ "name": "Color & White Balance Shoot Planner",
+ "function": "plans a color frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#e879f9",
+ "layout": "split",
+ "port": 35700,
+ "defaults": [
+  100.0,
+  6.0,
+  10.0,
+  10.0
+ ],
+ "result": [
+  66.0,
+  16.67,
+  6.0,
+  90.91
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"10\" stroke-dasharray=\"28 10\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#e879f9\"/></svg>"
+}
